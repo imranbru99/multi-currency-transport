@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#f7f8fb"/>
+<rect x="0" y="0" width="520" height="900" rx="0" fill="#9a3412"/>
+<text x="48" y="80" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="650" text-anchor="start">Sableline</text>
+<text x="48" y="160" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="500" text-anchor="start">Runs today</text>
+<text x="48" y="230" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="54" font-weight="700" text-anchor="start">¥113,004</text>
+<text x="48" y="280" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="500" text-anchor="start">Osaka, Japan</text>
+<text x="48" y="360" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">Open loads</text>
+<text x="48" y="400" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="700" text-anchor="start">41</text>
+<text x="48" y="470" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">Crew on shift</text>
+<text x="48" y="510" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="700" text-anchor="start">5</text>
+<text x="48" y="620" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="700" text-anchor="start">Multi Currency Transport</text>
+<text x="48" y="660" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="500" text-anchor="start">Consumption tax 10%</text>
+<rect x="560" y="36" width="840" height="828" rx="24" fill="#ffffff"/>
+<text x="596" y="84" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Live book</text>
+<text x="596" y="122" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="700" text-anchor="start">Unit</text>
+<line x1="596" y1="230" x2="1340" y2="230" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="192" r="10" fill="#f3e7e3"/>
+<text x="644" y="188" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Hana Tan</text>
+<text x="644" y="212" fill="#9a3412" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Rolling</text>
+<text x="1340" y="198" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">¥4,645</text>
+<line x1="596" y1="308" x2="1340" y2="308" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="270" r="10" fill="#f3e7e3"/>
+<text x="644" y="266" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Kenji Pham</text>
+<text x="644" y="290" fill="#9a3412" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Loading</text>
+<text x="1340" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">¥4,669</text>
+<line x1="596" y1="386" x2="1340" y2="386" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="348" r="10" fill="#f3e7e3"/>
+<text x="644" y="344" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Mei Tan</text>
+<text x="644" y="368" fill="#9a3412" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Delivered</text>
+<text x="1340" y="354" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">¥4,693</text>
+<line x1="596" y1="464" x2="1340" y2="464" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="426" r="10" fill="#f3e7e3"/>
+<text x="644" y="422" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Sora Pham</text>
+<text x="644" y="446" fill="#9a3412" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Delayed</text>
+<text x="1340" y="432" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">¥4,717</text>
+<line x1="596" y1="542" x2="1340" y2="542" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="504" r="10" fill="#f3e7e3"/>
+<text x="644" y="500" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Linh Tan</text>
+<text x="644" y="524" fill="#9a3412" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Rolling</text>
+<text x="1340" y="510" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">¥4,667</text>
+<line x1="596" y1="620" x2="1340" y2="620" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="582" r="10" fill="#f3e7e3"/>
+<text x="644" y="578" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Jiwoo Pham</text>
+<text x="644" y="602" fill="#9a3412" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Loading</text>
+<text x="1340" y="588" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">¥4,691</text>
+<line x1="596" y1="698" x2="1340" y2="698" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="660" r="10" fill="#f3e7e3"/>
+<text x="644" y="656" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">An Tan</text>
+<text x="644" y="680" fill="#9a3412" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Delivered</text>
+<text x="1340" y="666" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">¥4,715</text>
+<line x1="596" y1="776" x2="1340" y2="776" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="738" r="10" fill="#f3e7e3"/>
+<text x="644" y="734" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Riku Pham</text>
+<text x="644" y="758" fill="#9a3412" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Delayed</text>
+<text x="1340" y="744" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">¥4,739</text>
+</svg>
